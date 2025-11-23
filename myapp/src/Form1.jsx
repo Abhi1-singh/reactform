@@ -7,7 +7,7 @@ function Form1() {
       <div className='log'>
 
       <form>
-        <h1>  Log In Form</h1>
+        <h1>  hjLog In Form</h1>
       <div className='email'>
       <label>Email-Id:</label>
       <input type='text'></input>
